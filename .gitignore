@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+server.log
+*.csv
+*.xlsx
+*.txt
+!requirements.txt
+.DS_Store
+gunicorn.log
+.claude/
